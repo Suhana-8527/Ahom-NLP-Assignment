@@ -1,0 +1,3 @@
+# Corpus preparation
+Add >=100 genuine Ahom sentences. Every row must have a traceable source and page/entry/folio locator. Never copy an uncited sentence or invent a source. Keep the original script and romanization in separate columns where available.
+Suggested source families to investigate (verify bibliographic details and exact passages): Grierson's Linguistic Survey materials; Terwiel's Ahom materials; SEAlang Ahom dictionary; DoBeS documentation; Phukan's Ahom primer/grammar; British Library EAP373 manuscript images. The example repository says its own corpus draws on Grierson (1902, 1904) and Terwiel (1989); this is a lead, not proof that any particular sentence is present in those sources.

@@ -1,0 +1,9 @@
+URGENT FINAL CHECKLIST
+[ ] Add >=100 real Ahom sentences in corpus/ahom_corpus.csv
+[ ] Every row has source and page_or_entry
+[ ] Add corpus/ahom_pos.tsv with manually checked tags
+[ ] Add corpus/word_semantics.csv with >=20 words and cited senses/relations
+[ ] Add cited CFG rules and parse 10 sentences
+[ ] Run notebook end-to-end; save actual outputs and figures
+[ ] Replace reference-only metrics in report/REPORT.pdf
+[ ] Push repository to https://github.com/Suhana-8527/Ahom-NLP-Suhana
